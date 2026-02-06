@@ -1,0 +1,6 @@
+venv/
+xtts/
+__pycache__/
+*.onnx
+.DS_Store
+output*.wav
